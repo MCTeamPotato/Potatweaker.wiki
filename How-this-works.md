@@ -26,6 +26,14 @@
 → 进入Part V。
 ## Part V
 → 最后，如果实体顺利地加入了世界，就为它加上“potatweaker.spawned”的标签。
+# 注意
+在同一列索引中，并不是每一个值都是有被用到的。
+
+比如，如果你将“remove”配置为 true、“removal matches chance”配置为 false，那么“replace chance”和“replacer”就不再被需要了。
+
+但你依然需要填满此索引下的所有值，因为事件是根据索引来运作的。如果你不填满，当你要配置多个实体时，事情可能不会如你的意。
+
+继续遵照上面那个例子，你可以随便填点什么，比如把“replace chance”填成 114514，把“replacer”填成 I love you（但布尔值不能随便乱填，它就 true 跟 false 这俩值，乱填会报错的）。
 ____
 ____
 ____
@@ -54,9 +62,6 @@ ____
 → Enter Part V.
 ## Part V
 → Finally, if the entity joins world successfully, add "potatweaker.spawned" tag to it.
-____
-____
-____
 # Attention
 Not every value is used in a configuration file.
 

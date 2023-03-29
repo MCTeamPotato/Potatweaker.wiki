@@ -12,6 +12,8 @@
 
 → 根据索引位置获取配置中“remove by chance”、“is removal”、“the replacement chance”的值。
 
+→ 进入Part II。
+
 ## Part II
 → 检查“is removal”的值，若为 true，进入 Part III，若为 false，进入 Part IV。
 ## Part III

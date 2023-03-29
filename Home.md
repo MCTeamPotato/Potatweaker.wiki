@@ -26,3 +26,28 @@
 → 进入Part V。
 ## Part V
 → 最后，如果实体顺利地加入了世界，就为它加上“potatweaker.spawned”的标签。
+# English
+## Part I
+→ Entity joins world
+
+→ Check if the config is empty. If yes, no further execution, otherwise continue.
+
+→ Get the index of this entity in "the replaced" config. If the index is -1 (That means this entity doesn't exist in the "the replaced" config), no further execution, otherwise continue.
+
+→ Check if this entity has "potatweaker.spawned" tag. If yes, no further execution, otherwise continue.
+
+→ Get the values of "remove by chance", "is removal", "the replacement chance" according to the index
+
+→ Enter Part II.
+## Part II
+→ Check the value of "is removal". If it's true, enter Part III, otherwise enter Part IV.
+## Part III
+→ Check the value of "remove by chance". If it's true, cancel the EntityJoinWorld event according to the "the replacement chance" value, otherwise immediately cancel the event.
+
+→ Enter Part V.
+## Part IV
+→ Cancel the EntityJoinWorld event according to the "the replacement chance" value and "/execute in dim run summon entity position nbt" will be called to replace it.
+
+→ Enter Part V.
+## Part V
+→ Finally, if the entity joins world successfully, add "potatweaker.spawned" tag to it.

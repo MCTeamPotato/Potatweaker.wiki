@@ -26,10 +26,10 @@
 # Attention
 Not every value is used in a configuration file.
 
-For example, if you configure the "remove" to "true" and "removal matches chance" to false, the "replace chance" and "replacer" is not necessary anymore.
+For example, if you configure the "is removal" to "true" and "remove by chance" to false, the "the replacement chance" and "the replacer" is not necessary anymore.
 
 But you still need to fill in all values for a config set of an entity. 
 
 Because the event works with INDEX. Things won't go well if you don't follow this index rule when you add multiple entities.
 
-Continuing with the example above, you can write 114514 to "replace chance" & "I love you" to "replacer" as they're not used in this set.
+Continuing with the example above, you can write 114514 to "replace chance" & "I love you" to "the replacer" as they're not used in this set.

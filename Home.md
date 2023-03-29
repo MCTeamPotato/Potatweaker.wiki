@@ -26,7 +26,9 @@
 → 进入Part V。
 ## Part V
 → 最后，如果实体顺利地加入了世界，就为它加上“potatweaker.spawned”的标签。
-________
+____
+____
+____
 # English
 ## Part I
 → Entity joins world

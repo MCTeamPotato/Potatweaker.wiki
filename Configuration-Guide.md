@@ -91,5 +91,3 @@ remove by chance: [false, true, false, false]
 ## Other explanation
 
 NBT does not need to write "{}", just write the string directly, for example, if the replacer is a witherstorm, write "Phase:7" or something like that.
-
-In fact, replacer is also replaced, for example, you write a zombie probability replaced by a skeleton, and then write a skeleton probability replaced by a zombie, then this replacement can be nesting recursive, and will have a significant impact on performance or even archive freeze (that is, you are writing a turd), if you have some strange needs and therefore think I should ban such nesting, you can give me feedback, but I won't write if no one gives feedback, I'm lazy.
